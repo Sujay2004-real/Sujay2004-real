@@ -1,161 +1,92 @@
-<div align="center">
+<a href="https://github.com/Sujay2004-real?tab=repositories">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+    <img src="assets/hero.svg" width="100%" alt="Sujay G, security and AI engineering student. Every network is a board. Beside the text, a chessboard made of hex bytes: a red knight hops across it reading bytes until a rook catches it.">
+  </picture>
+</a>
 
-  <!-- Animated Header Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,50:0077B5,100:00F3FF&height=200&section=header&text=Sujay%20G&fontColor=FFFFFF&fontSize=60&fontAlignY=38&desc=Cybersecurity%20%26%20AI%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" width="100%"/>
+I'm a computer science student in Bengaluru, working where security meets AI. I write tools that test systems with permission, and tools that notice when someone is testing them without it. Chess is my hobby, which explains the board.
 
-  <!-- Dynamic Typing Header -->
-  <a href="https://github.com/Sujay2004-real">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F3FF&center=true&vcenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sujay+G;Cybersecurity+%26+AI+Engineer;Building+AI-Assisted+Red+Teaming+Tools;Developing+RAG+%26+Agentic+Security+Systems" alt="Typing SVG" />
-  </a>
+**[LinkedIn](https://linkedin.com/in/sujay-g-b8b677211)** &nbsp;·&nbsp; **[Email](mailto:sujayg.2004.sep1@gmail.com)**
 
-  <p align="center">
-    <b>CS Engineering Student</b> @ <i>East Point College of Engineering & Technology</i><br/>
-    Specializing in <b>Cybersecurity, AI Engineering (RAG / Agentic AI) & Cloud Security</b>
-  </p>
+<details>
+<summary><b>The board above is a hex dump. Can you read it?</b></summary>
+<br>
 
-  <!-- Status & Tech Badges -->
-  <p align="center">
-    <a href="https://linkedin.com/in/sujay-g-b8b677211"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:sujayg.2004.sep1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://github.com/Sujay2004-real"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-    <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-00F3FF?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Location"/>
-  </p>
+Its 64 squares are 64 bytes of ASCII, read left to right from the top:
 
-  <img src="https://komarev.com/ghpvc/?username=Sujay2004-real&label=Profile%20Views&color=00f3ff&style=flat-square" alt="Profile Views"/>
-
-</div>
-
----
-
-### ⚡ `whoami`
-
-```bash
-sujay@sec-ai-node:~$ cat about_me.json
-{
-  "name": "Sujay G",
-  "role": "Cybersecurity & AI Engineer",
-  "focus_areas": [
-    "AI-Assisted Red Teaming & Ethical Hacking Tools",
-    "Real-Time Network Anomaly Detection",
-    "Agentic AI & Retrieval-Augmented Generation (RAG)",
-    "Cloud Security Architecture (Azure)"
-  ],
-  "current_status": "BE in CSE (IoT, Cybersecurity & Blockchain Technology)",
-  "mission": "Combining AI intelligence with robust network defense to mitigate emerging threats."
-}
+```text
+00  49 20 42 52 45 41 4B 20  I BREAK
+08  49 4E 20 57 49 54 48 20  IN WITH
+10  43 4F 4E 53 45 4E 54 20  CONSENT
+18  41 4E 44 20 44 45 46 45  AND DEFE
+20  4E 44 20 57 49 54 48 20  ND WITH
+28  45 56 49 44 45 4E 43 45  EVIDENCE
+30  2E 20 54 52 55 53 54 20  . TRUST
+38  4E 4F 54 48 49 4E 47 2E  NOTHING.
 ```
 
----
+The knight is an intruder. It only makes legal knight moves, and the bytes it lands on spell **INSIDER**. The rook is the detector: the last hop is the first one to cross its line.
 
-## 🚀 Featured Security & AI Projects
+</details>
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/Sujay2004-real/red-teaming-framework">🎯 AI-Assisted Red Teaming Framework</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-          <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        </p>
-        <p>A human-in-the-loop platform for <b>authorized</b> security assessments. Reads a client engagement letter, drafts a scoped assessment plan, and runs each scanner command <b>only after explicit human approval</b>.</p>
-        <ul>
-          <li><b>Fail-closed policy engine:</b> per-tool allowlist enforces scope; nothing unauthorized can run.</li>
-          <li><b>Full engagement lifecycle:</b> scoping → recon → analysis → exploitation → reporting.</li>
-          <li><b>Agentic planning + RAG:</b> AI drafts next steps from observed findings; the AI can never widen authority.</li>
-          <li><b>Client-ready HTML reports</b> with a full command audit trail.</li>
-        </ul>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/Sujay2004-real/cyberguard-url-scanner">🛡️ CyberGuard URL Scanner</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-          <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-          <img src="https://img.shields.io/badge/VirusTotal-3949AB?style=flat-square&logo=virustotal&logoColor=white" />
-          <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-        </p>
-        <p>A decoupled URL threat-analysis engine with a Python/Flask API backend and a lightweight HTML/JS frontend.</p>
-        <ul>
-          <li><b>Heuristic + lexical probing:</b> HTTP inspection and link-structure analysis.</li>
-          <li><b>VirusTotal engine:</b> aggregates multi-scanner telemetry.</li>
-          <li><b>AI risk synthesis:</b> generates human-readable threat context & mitigation notes.</li>
-          <li>🏆 <i>Built for Hackverse Hackathon 2026 (EPCET)</i></li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/Sujay2004-real/network-anomaly-detection">🛰️ Network Anomaly Detection</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-          <img src="https://img.shields.io/badge/Machine--Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-          <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-        </p>
-        <p>An unsupervised ML framework for real-time intrusion detection and network behavior monitoring.</p>
-        <ul>
-          <li><b>Isolation Forest model:</b> identifies rare telemetry patterns without labeled attack data.</li>
-          <li><b>Traffic inspection:</b> flags suspicious spikes & unusual ports.</li>
-          <li><b>Adapts to novel attack vectors</b> without retraining on known signatures.</li>
-        </ul>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/Sujay2004-real/Cybersecurity-Internship">🔐 Cybersecurity Internship Projects</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-          <img src="https://img.shields.io/badge/Security-00F3FF?style=flat-square&logo=hackthebox&logoColor=black" />
-        </p>
-        <p>A collection of security tooling built during my internship with Codtech IT Solutions.</p>
-        <ul>
-          <li>Hands-on implementations across cryptography, scanning, and security automation.</li>
-          <li>Applied Python for practical defensive tooling.</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-</div>
+## <img src="assets/knight.svg" width="28" align="center" alt=""> Offensive security
 
----
+### [Red Team Control Center](https://github.com/Sujay2004-real/red-teaming-framework)
 
-## 🛠️ Technical Skill Matrix
+<a href="https://github.com/Sujay2004-real/red-teaming-framework"><img src="assets/red-team.svg" width="100%" alt="An in-scope nmap command passes the scope policy, waits for approval, then runs. An out-of-scope command is stopped at the policy."></a>
 
-| Domain | Technologies & Frameworks |
+A workspace for authorized security assessments. It reads the engagement letter, drafts a plan with or without an AI provider, and holds every scanner command until a person approves it. Out-of-scope commands are refused by policy. What comes out is an evidence-backed HTML report.
+
+`Python` `FastAPI` `React` `Docker`
+
+## <img src="assets/rook.svg" width="28" align="center" alt=""> Detection and defence
+
+### [Network Anomaly Detection](https://github.com/Sujay2004-real/network-anomaly-detection)
+
+<a href="https://github.com/Sujay2004-real/network-anomaly-detection"><img src="assets/anomaly.svg" width="100%" alt="A scatter of points cut by random lines. The red outlier is alone after 4 cuts; a normal point takes 13."></a>
+
+Slice data at random and the odd one out is alone first. That is an Isolation Forest. Here it learns what normal traffic looks like from the CIC-IDS2017 dataset, then flags port scans and DDoS floods in replayed traffic, with no labelled attacks in its training.
+
+`Python` `scikit-learn` `Flask`
+
+### [CyberGuard URL Scanner](https://github.com/Sujay2004-real/cyberguard-url-scanner)
+
+<a href="https://github.com/Sujay2004-real/cyberguard-url-scanner"><img src="assets/cyberguard.svg" width="100%" alt="A fake PayPal address with three parts marked: login in host, plus 25; posing as PayPal, plus 58; bait word, plus 18. Score 100, likely malicious."></a>
+
+Judges a link without opening it. CyberGuard scores the address itself, checks it against a blocklist, and shows which parts gave it away. The score above is its real output. Built for Hackverse 2026. **[Try it live](https://cyberguard-api-grx6.onrender.com)**
+
+`Python` `Flask` `JavaScript`
+
+## Testing AI
+
+### [PromptOps](https://github.com/Sujay2004-real/promptops)
+
+<a href="https://github.com/Sujay2004-real/promptops"><img src="assets/promptops.svg" width="100%" alt="The accepted prompt passes 30 of 30 test cases. The candidate passes 28, failing on a medical claim and an unapproved promise, so the change is rejected."></a>
+
+Version control and regression tests for prompts. Change the wording, run the same 30 business cases, and see exactly what broke before it ships. The picture is the bundled demo, which breaks two answers on purpose to prove the gate catches them.
+
+`Python` `YAML` `GitHub Actions`
+
+## More projects
+
+- **[Chess Line Interface](https://github.com/Sujay2004-real/chess-line-interface)**: chess in the terminal with real piece graphics, tournament clocks, Chess960 and an optional Stockfish opponent.
+- **[Cricket Squad Architect](https://github.com/Sujay2004-real/cricket-squad-architect)**: a live multiplayer cricket auction, invented by a friend and built by me with React, Socket.IO and PostgreSQL.
+- **[Internship tools](https://github.com/Sujay2004-real/Cybersecurity-Internship)**: a file integrity checker, web app scanner, port scanner and encryption workstation, made at Codtech IT Solutions.
+
+## What I work with
+
+| Area | Tools and topics |
 | :--- | :--- |
-| 🛡️ **Cybersecurity & Defense** | Red Teaming, Policy-Gated Execution, Network Troubleshooting, Routing & Switching, IP Subnetting, Cisco Packet Tracer, Linux Hardening |
-| 🤖 **Artificial Intelligence & ML** | Agentic AI Systems, RAG Architectures, Unsupervised ML (Isolation Forest), Prompt Engineering, Scikit-learn |
-| 💻 **Development & Scripting** | Python, FastAPI, Flask, React, Docker, RESTful APIs, HTML5/CSS3, JavaScript |
-| ☁️ **Cloud & Infrastructure** | Microsoft Azure Fundamentals (AZ-900), Cloud Security & Privacy, Linux Administration, CI/CD |
+| **Security** | Red teaming, network troubleshooting, routing and subnetting, Linux hardening, Cisco Packet Tracer |
+| **AI and ML** | Agentic systems, RAG, anomaly detection, scikit-learn, prompt evaluation |
+| **Building** | Python, FastAPI, Flask, TypeScript, React, Docker, GitHub Actions |
+| **Cloud** | Azure fundamentals (AZ-900), cloud security, Linux administration |
 
----
+## Background
 
-## 📜 Certifications & Achievements
+**BE, Computer Science** (IoT, Cybersecurity and Blockchain Technology), East Point College of Engineering and Technology
 
-- 🥇 **Cisco NetAcad:** *Introduction to Cybersecurity*
-- 🔐 **Infosys Springboard:** *Computer Network & Internet Security*
-- ⚡ **Infosys Springboard:** *Data Structures and Algorithms*
-- 🏆 **Hackverse Hackathon 2026 (Dept of AI/ML, EPCET):** *Certificate of Participation* — built a full-stack Malicious URL Scanner
-- 🎖️ **Leadership:** *Student Coordinator (EPCET)* | *Student of the Year (KGES)*
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Sujay2004-real&show_icons=true&theme=cyberpunk&hide_border=true&count_private=true" alt="Sujay's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sujay2004-real&layout=compact&theme=cyberpunk&hide_border=true" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- Animated contribution snake (see setup note below) -->
-  <img src="https://raw.githubusercontent.com/Sujay2004-real/Sujay2004-real/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%"/>
-</div>
-
----
-
-<div align="center">
-  <p><i>"Securing tomorrow's digital infrastructure with intelligent, AI-driven cyber defense."</i></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F3FF,100:0077B5&height=100&section=footer" width="100%"/>
-</div>
+- Cisco Networking Academy: Introduction to Cybersecurity
+- Infosys Springboard: Computer Network and Internet Security; Data Structures and Algorithms
+- Student Coordinator at EPCET, and Student of the Year at KGES

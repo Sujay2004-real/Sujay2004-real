@@ -305,10 +305,56 @@ def promptops():
     save("promptops.svg", 1280, 300, "PromptOps demo: the accepted prompt passes 30 of 30 cases, the candidate 28 of 30, so the change is rejected.", body, css)
 
 
+def guardgap():
+    """The repo's own demo: ten rules, removed in turn; its tests notice one."""
+    # Order as guardgap prints it. Only the refund limit (second) was tested.
+    pawn = ('<path d="M17 60V53H53V60Z"/><path d="M22 50C29 46 31 39 31 33H25V28H45V33H39C39 39 41 46 48 50Z"/>'
+            '<circle cx="35" cy="19" r="10"/>')
+    T, size, y0, caught, css = 14, 96, 92, 1, ""
+    write = 7.4
+
+    def show(cls, *stops):
+        nonlocal css
+        frames, last = "", stops[0][1]
+        for t, v in stops:
+            frames += f"{100 * t / T:.1f}%{{opacity:{last}}}{100 * (t + .15) / T:.1f}%{{opacity:{v}}}" if t else f"0%{{opacity:{v}}}"
+            last = v
+        css += f".{cls}{{animation:{cls} {T}s infinite}}@keyframes {cls}{{{frames}100%{{opacity:{last}}}}}"
+
+    body = rect(0, 0, 1280, 300, PALE) + rect(960, 0, 320, 300, RED)
+    body += SANS.text("Remove a rule. Does a test fail?", 48, 60, 34, INK)
+    for i in range(10):
+        x, t = i * size, .6 + i * .6
+        body += rect(x, y0, size, size, INK if i % 2 else BLUE)
+        if i != caught:
+            body += rect(x, y0, size, size, RED, f'opacity="0" class="g{i}"')
+            show(f"g{i}", (0, 0), (t, 1), (write + i * .14, 0))
+        body += f'<g class="p{i}"><g transform="translate({x} {y0}) scale({size / 70:.4f})" fill="{WHITE}">{pawn}</g></g>'
+        a, b, c, d = (100 * v / T for v in (t, t + .2, t + .4, t + .6))
+        css += (f".p{i}{{animation:p{i} {T}s infinite}}@keyframes p{i}{{0%,{a:.1f}%{{transform:none;opacity:1}}"
+                f"{b:.1f}%,{c:.1f}%{{transform:translateY(-40px);opacity:0}}{d:.1f}%,100%{{transform:none;opacity:1}}}}")
+        body += (f'<g class="w{i}">{rect(x, y0 + size, size, 40, BLUE if i == caught else RED)}'
+                 f'<path d="M{x + 38} {y0 + size + 21}l7 7l13 -14" fill="none" stroke="{WHITE}" stroke-width="5"/></g>')
+        show(f"w{i}", (0, 0), (t + .1 if i == caught else write + i * .14, 1))
+    x = 48
+    for colour, label in ((BLUE, "your test"), (RED, "written by guardgap")):
+        body += rect(x, 252, 24, 24, colour) + SANS.text(label, x + 36, 274, 28, INK)
+        x += 72 + SANS.width(label, 28)
+    body += SLAB.text("0/10", 1120, 156, 82, WHITE, "middle", 'class="s0" opacity="0"')
+    body += SLAB.text("1/10", 1120, 156, 82, WHITE, "middle", 'class="s1" opacity="0"') + SLAB.text("10/10", 1120, 156, 82, WHITE, "middle", 'class="s2"')
+    body += SANS.text("rules tested", 1120, 212, 32, WHITE, "middle")
+    noticed = .6 + caught * .6 + .1
+    show("s0", (0, 1), (noticed, 0))
+    show("s1", (0, 0), (noticed, 1), (write + 1.5, 0))
+    show("s2", (0, 0), (write + 1.5, 1))
+    save("guardgap.svg", 1280, 300, "guardgap demo: ten rules are removed in turn. The tests notice one, so guardgap writes the other nine.", body, css)
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     hero()
     red_team()
     anomaly()
     cyberguard()
+    guardgap()
     promptops()

@@ -60,6 +60,14 @@ Judges a link without opening it. CyberGuard scores the address itself, checks i
 
 ## Testing AI
 
+### [guardgap](https://github.com/Sujay2004-real/guardgap)
+
+<a href="https://github.com/Sujay2004-real/guardgap"><img src="assets/guardgap.svg" width="100%" alt="Ten rules drawn as pawns, each lifted off the board in turn. The demo's tests notice 1 of 10. guardgap writes the other nine."></a>
+
+An AI agent's permission rules are only as safe as the tests that would notice one missing. guardgap removes each rule, runs the existing tests, and when nothing fails it writes a test that does, then proves it. On five agent setups from public repositories it found two untested rules, and [two false alarms](https://github.com/Sujay2004-real/guardgap/blob/main/RESULTS.md) I traced and wrote up.
+
+`Python` `OpenAI Agents SDK` `pytest` `GitHub Actions`
+
 ### [PromptOps](https://github.com/Sujay2004-real/promptops)
 
 <a href="https://github.com/Sujay2004-real/promptops"><img src="assets/promptops.svg" width="100%" alt="The accepted prompt passes 30 of 30 test cases. The candidate passes 28, failing on a medical claim and an unapproved promise, so the change is rejected."></a>
